@@ -4,7 +4,7 @@ return {
     },
     ["BloxStrike"] = {
         Nome = "Blox Strike",
-        ScriptUrl = "https://gist.githubusercontent.com/vitorsamuel20107-art/ee956bd88066e5f2dec45b063fb20bf2/raw/395cd93001514e3281c3465e73c2bdf7d8bee6a8/gistfile1.txt",
+        ScriptUrl = "https://gist.githubusercontent.com/Bancodedados83838/8ea87ef8ea68efd5470f859bd0d0612f/raw/3b2bbd20287247e55d4765240ce6bf98ca26228d/gistfile1.txt",
         IDs = {114234929420007, 108194354348181, 135434213652028, 114234929420007}
     },
     ["RioRP"] = {
