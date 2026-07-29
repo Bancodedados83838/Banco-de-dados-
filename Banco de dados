@@ -1,0 +1,15 @@
+return {
+    ["CHAVES_PERMANENTES"] = {
+        ["FFH4X-FREE-PERM"] = true
+    },
+    ["BloxStrike"] = {
+        Nome = "Blox Strike",
+        ScriptUrl = "https://gist.githubusercontent.com/vitorsamuel20107-art/ee956bd88066e5f2dec45b063fb20bf2/raw/395cd93001514e3281c3465e73c2bdf7d8bee6a8/gistfile1.txt",
+        IDs = {114234929420007, 108194354348181, 135434213652028, 114234929420007}
+    },
+    ["RioRP"] = {
+        Nome = "Rio RP",
+        ScriptUrl = "https://gist.githubusercontent.com/ndjskakanannsnskakanawkwjs-boop/826b57541c1d25ce4d959d5de3cf2db8/raw/e96430f0970dcf1739eb225ceca01b7015229198/gistfile1.txt",
+        IDs = {112161019645846}
+    }
+}
